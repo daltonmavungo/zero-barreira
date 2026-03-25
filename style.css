@@ -1,0 +1,550 @@
+:root {
+    --purple: #6c5ce7;
+    --dark-purple: #4834d4;
+    --green: #008080;
+    --light-gray: #f9f9f9;
+    --text-color: #333;
+    --nav-height: 56px;
+}
+
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    color: var(--text-color);
+    line-height: 1.6;
+    padding-top: var(--nav-height);
+}
+
+.sr-only{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+
+/* Header */
+
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 10px 5%;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.92);
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+    
+}
+
+header ul li a:hover {
+    color: purple; /* Rosa Choque/Hot Pink */
+}
+
+header a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+.btn-top {
+    background: var(--dark-purple);
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.btn-top:hover{
+    filter: brightness(1.12);
+}
+
+.btn-top:focus-visible{
+    outline: 2px solid rgba(72, 52, 212, 0.45);
+    outline-offset: 2px;
+}
+
+.logo img {
+    height: 36px;
+    width: auto;
+    display: block;
+}
+
+
+/* Hero */
+.hero {
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    padding: 56px 10% 96px;
+    background: #fff;
+}
+
+.hero::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0.55),
+        rgba(255, 255, 255, 0.25)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.video-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.35;
+    transform: scale(1.02);
+    filter: brightness(0.86) contrast(1.02) saturate(0.95);
+}
+
+.badge {
+    background: #e0ffff;
+    color: #008080;
+    padding: 8px 16px;
+    border-radius: 16px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    position: relative;
+    z-index: 3;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    margin: 24px 0;
+}
+
+.hero h1 span {
+    color: var(--purple);
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 32px;
+    color: #666;
+}
+
+.btn-primary {
+    background: var(--green);
+    color: white;
+    border: none;
+    padding: 16px 32px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-right: 16px;
+}
+
+.btn-primary:hover{
+    background-color:#0bacac ;
+    color: white;
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid #ccc;
+    padding: 16px 32px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+/* Benefits Grid */
+.benefits {
+    padding: 64px 5%;
+    background: var(--light-gray);
+}
+
+.grid-benefits {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-top: 40px;
+}
+
+.card-b {
+    background: #fff;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+/* Efeito de destaque ao passar o rato nos cards de benefícios e itens do kit */
+.card-b, .kit-item {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.card-b:hover, .kit-item:hover {
+    transform: translateY(-8px); /* Levanta o card */
+    box-shadow: 0 12px 24px rgba(108, 92, 231, 0.2); /* Sombra suave com o roxo da marca */
+    background-color: #ffffff;
+    border: 1px solid var(--purple); /* Opcional: borda subtil na cor principal */
+}
+
+/* Ajuste específico para as imagens do kit no hover */
+.kit-item:hover img {
+    filter: brightness(1.05); /* Dá um brilho leve à imagem */
+    transition: 0.3s;
+}
+
+/* Feature Highlight */
+.feature-highlight {
+    display: flex;
+    align-items: center;
+    padding: 80px 5%;
+    gap: 48px;
+}
+
+.feature-img img {
+    width: 100%;
+    max-width: 90%;
+    border-radius: 20px;
+}
+ 
+.feature-text ul{
+    list-style: none; /* Tira o estilo de lista (as bolinhas) */
+    padding: 0;
+    margin: 0;
+    display: flex; /* Coloca os itens em linha */
+    align-items: center; /* Alinha verticalmente com o logo/botão */
+    gap: 24px; /* Cria um espaço uniforme entre os links */
+
+}
+.feature-text span {
+    color: var(--green);
+    text-decoration: underline;
+}
+
+/* Kit Grid */
+.kit-section {
+    padding: 64px 5%;
+    text-align: center;
+}
+
+.kit-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 32px;
+    margin-top: 48px;
+}
+
+.kit-item{
+    background-color: var(--light-gray);
+     border-radius: 12px;
+}
+
+.kit-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+/* CTA Final */
+.cta-final {
+    text-align: center;
+    padding: 100px 10%;
+    background: #f4f1ff;
+}
+
+
+
+.cta-final h2 span {
+    color: var(--purple);
+    
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .feature-highlight {
+        flex-direction: column;
+    }
+    .hero h1 {
+        font-size: 2rem;
+    }
+}
+
+/* Evita o conteúdo "esconder" em links âncora quando o navbar é fixo */
+section {
+    scroll-margin-top: var(--nav-height);
+}
+
+/* Chat widget */
+.chat-widget{
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 1001;
+    font-family: inherit;
+}
+
+.chat-toggle{
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: none;
+    background: var(--dark-purple);
+    color: #fff;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    box-shadow: 0 12px 24px rgba(72, 52, 212, 0.25);
+    position: relative;
+}
+
+.chat-notification{
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ff3b3b;
+    box-shadow: 0 0 0 3px rgba(255, 59, 59, 0.25);
+}
+
+.chat-notification.is-hidden{
+    display: none;
+}
+
+.chat-panel{
+    position: absolute;
+    right: 0;
+    bottom: 64px;
+    width: 360px;
+    max-width: calc(100vw - 48px);
+    background: #ffffff;
+    border: 1px solid rgba(72, 52, 212, 0.18);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    transform: translateY(8px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.chat-panel.is-open{
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.chat-header{
+    padding: 12px 16px;
+    background: rgba(108, 92, 231, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.chat-title{
+    font-weight: 700;
+    color: var(--dark-purple);
+}
+
+.chat-close{
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: var(--dark-purple);
+    font-size: 20px;
+    line-height: 1;
+}
+
+.chat-messages{
+    height: 240px;
+    padding: 12px 16px;
+    overflow: auto;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-bubble{
+    display: block;
+    padding: 10px 12px;
+    border-radius: 12px;
+    margin: 8px 0;
+    max-width: 85%;
+    font-size: 14px;
+    line-height: 1.4;
+    word-break: break-word;
+    width: fit-content;
+}
+
+.chat-bubble.is-user{
+    background: rgba(0, 128, 128, 0.12);
+    color: #006666;
+    border: 1px solid rgba(0, 128, 128, 0.20);
+    margin-left: auto;
+    margin-right: 0;
+}
+
+.chat-bubble.is-bot{
+    background: rgba(72, 52, 212, 0.10);
+    color: #2f247b;
+    border: 1px solid rgba(72, 52, 212, 0.18);
+    margin-right: auto;
+    margin-left: 0;
+}
+
+.chat-form{
+    display: flex;
+    gap: 8px;
+    padding: 12px 12px;
+    border-top: 1px solid rgba(72, 52, 212, 0.10);
+}
+
+.chat-input{
+    flex: 1;
+    border: 1px solid rgba(72, 52, 212, 0.18);
+    border-radius: 12px;
+    padding: 12px 12px;
+    font-size: 14px;
+    outline: none;
+}
+
+.chat-input:focus{
+    border-color: rgba(72, 52, 212, 0.45);
+}
+
+.chat-send{
+    border: none;
+    border-radius: 12px;
+    background: var(--green);
+    color: #fff;
+    padding: 12px 16px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+@media (max-width: 480px){
+    .chat-panel{
+        width: 320px;
+        bottom: 68px;
+    }
+}
+
+/* Modal de contactos */
+.contacts-modal{
+    position: fixed;
+    inset: 0;
+    z-index: 1003;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.contacts-modal.is-open{
+    display: flex;
+}
+
+.contacts-backdrop{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+}
+
+.contacts-content{
+    position: relative;
+    width: 100%;
+    max-width: 520px;
+    margin: 0 16px;
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 24px 48px rgba(0,0,0,0.18);
+    border: 1px solid rgba(72, 52, 212, 0.16);
+}
+
+.contacts-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    background: rgba(108, 92, 231, 0.10);
+}
+
+.contacts-title{
+    font-weight: 800;
+    color: var(--dark-purple);
+}
+
+.contacts-close{
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: var(--dark-purple);
+    font-size: 20px;
+    line-height: 1;
+}
+
+.contacts-body{
+    padding: 20px 20px 24px;
+}
+
+.contacts-text{
+    margin: 0 0 12px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.contacts-link{
+    display: block;
+    margin: 0 0 12px;
+    color: #006666;
+    text-decoration: none;
+    padding: 12px 12px;
+    border: 1px solid rgba(0, 128, 128, 0.22);
+    border-radius: 12px;
+    font-weight: 700;
+}
+
+.contacts-link:hover{
+    border-color: rgba(0, 128, 128, 0.45);
+}

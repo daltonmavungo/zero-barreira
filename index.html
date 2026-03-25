@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transforme seu ciclo - Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo" ><img src="assets/imgs/Logo com escudo estilizado (1) 2.png" alt="logo_ukai_tata"></div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#benefits">Porquê utilizar</a></li>
+                <li><a href="#nosso_produto">Nosso Produto</a></li>
+            </ul>
+            <button class="btn-top" type="button" data-contacts-open>Adquirir o Kit</button>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+            <div class="hero-content">
+            <span class="badge">Sustentabilidade</span>
+            <h1>Transforme o seu ciclo com <span>Confiança</span> e <span>Autonomia</span>.</h1>
+            <p>A solução pensada para o seu dia a dia, respeitando a sua saúde e facilitando a sua rotina para sempre.</p>
+            <div class="hero-btns">
+                <button class="btn-primary" type="button" data-contacts-open>Obter Kit Inclusivo</button>
+                <button class="btn-secondary" type="button" data-contacts-open>Ver como funciona</button>
+            </div>
+        </div>
+        <video
+            autoplay
+            muted
+            loop
+            playsinline
+            poster="assets/video/SAÚDE SEXUAL E REPRODUTIVA.mp4"
+            class="video-bg"
+            aria-hidden="true"
+            tabindex="-1"
+            role="presentation"
+        >
+        <source src="assets/video/SAÚDE SEXUAL E REPRODUTIVA.mp4" type="video/mp4">
+        O seu navegador não suporta vídeos.
+    </video>
+    
+    </section>
+
+    <section id="benefits" class="benefits">
+        <h2>Porque o conforto não deve ser um privilégio.</h2>
+        <p>Soluções criadas para quem vive uma rotina intensa e não abre mão do bem-estar e da segurança.</p>
+        
+        <div class="grid-benefits">
+            <div class="card-b">
+                <span class="icon"><img src="assets/icone/desconforto_icon.svg" alt="emoji_desconforto"></span>
+                <h3>Desconforto Menstrual</h3>
+                <p>Material suave que ajuda a reduzir irritações e o incômodo tradicional.</p>
+            </div>
+            <div class="card-b">
+                <span class="icon"><img src="assets/icone/falta_acesso_icon.svg" alt="falta_acesso_icon"></span>
+                <h3>Falta de Acesso</h3>
+                <p>Soluções duráveis para evitar gastos constantes e incertezas no acesso mensal.</p>
+            </div>
+            <div class="card-b">
+                <span class="icon"><img src="assets/icone/constrangimento_icon.svg" alt="constrangimento_icon"></span>
+                <h3>Constrangimento</h3>
+                <p>Design discreto para que se sinta segura em qualquer lugar.</p>
+            </div>
+            <div class="card-b">
+                <span class="icon"><img src="assets/icone/falta_controlo_icon.svg" alt="falta_acesso_icon"></span>
+                <h3>Falta de Controle</h3>
+                <p>Tecnologia de absorção máxima para evitar vazamentos durante o dia.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="feature-highlight">
+        <div class="feature-img">
+            <img src="assets/imgs/mulher_na_cadeira.jpeg" alt="Inclusão">
+        </div>
+        <div class="feature-text">
+            <h2>Uma revolução no <span>cuidado íntimo</span>.</h2>
+            <p>O nosso kit foi desenvolvido para ser prático, moderno e totalmente inclusivo. Liberdade para você performar sem restrições, mantendo o equilíbrio e a proteção que você merece.</p>
+            <ul>
+                <li><img src="assets/icone/correto_icon.svg" alt="correto_icon"> Inclui 2 unidades por kit</li>
+                <li> <img src="assets/icone/correto_icon.svg" alt="correto_icon"> Hipoalergênico</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="nosso_produto" class="kit-section">
+        <h2>O que está incluído no seu <span class="kit_text"> Kit</span>?</h2>
+        <div class="kit-grid">
+            <div class="kit-item">
+                <img src="assets/imgs/cuecas.png" alt="Cueca">
+                <h3>Cueca Absorvente</h3>
+                <p>Material de alta tecnologia para máxima absorção e conforto.</p>
+            </div>
+            <div class="kit-item">
+                <img src="assets/imgs/penso.png" alt="Absorvente_Reutilizável">
+                <h3>Absorvente</h3>
+                <p>Confortável, ecológico e prático para o seu dia a dia.</p>
+            </div>
+            <div class="kit-item">
+                <img src="assets/imgs/Bolsa_discreta.png" alt="Bolsa Discreta">
+                <h3>Bolsa Discreta</h3>
+                <p>Compacta e elegante para carregar seus itens com total segurança.</p>
+            </div>
+            <div class="kit-item">
+                <img src="assets/imgs/pulseira.png" alt="Pulseira_controlo">
+                <h3>Pulseira Conforto</h3>
+                <p>Acompanhe seu ciclo de forma sutil através da tecnologia inteligente.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-final">
+        <h2>Pronta para uma <span>nova fase</span>?</h2>
+        <p>Comece hoje mesmo a sua jornada para uma vida mais equilibrada e segura.</p>
+        <button class="btn-primary" type="button" data-contacts-open>Quero!</button>
+    </section>
+
+    <footer>
+        <p>© 2026 Confiança & Autonomia. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Chat widget (sem navegar para outra página) -->
+    <div class="chat-widget" aria-label="Chat">
+        <button type="button" class="chat-toggle" id="chatToggle" aria-label="Abrir chat">
+            <span class="chat-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Robô minimalista -->
+                    <rect x="7" y="7" width="10" height="10" rx="2" stroke="currentColor" stroke-width="2"/>
+                    <path d="M12 7V4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="12" cy="3" r="1" stroke="currentColor" stroke-width="2"/>
+                    <path d="M10 12h.01" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M14 12h.01" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M9 18h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M10 21v-3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M14 21v-3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M7 13H5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M19 13h-2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </span>
+            <span class="chat-notification" aria-hidden="true"></span>
+        </button>
+
+        <div class="chat-panel" id="chatPanel" role="dialog" aria-labelledby="chatTitle" aria-hidden="true">
+            <div class="chat-header">
+                <span class="chat-title" id="chatTitle">Atendimento</span>
+                <button type="button" class="chat-close" id="chatClose" aria-label="Fechar chat">×</button>
+            </div>
+
+            <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+
+            <form class="chat-form" id="chatForm">
+                <label class="sr-only" for="chatInput">Digite sua mensagem</label>
+                <input
+                    id="chatInput"
+                    type="text"
+                    class="chat-input"
+                    placeholder="Digite sua mensagem..."
+                    autocomplete="off"
+                    required
+                />
+                <button type="submit" class="chat-send">Enviar</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal de contactos (abre sem mudar de página) -->
+    <div class="contacts-modal" id="contactsModal" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="contacts-backdrop" id="contactsBackdrop" aria-hidden="true"></div>
+        <div class="contacts-content" role="document">
+            <div class="contacts-header">
+                <span class="contacts-title">Informações de contacto</span>
+                <button type="button" class="contacts-close" id="contactsClose" aria-label="Fechar">×</button>
+            </div>
+            <div class="contacts-body">
+                <p class="contacts-text">Whatsapp/telemovel:</p>
+                <a class="contacts-link" href="https://wa.me/244927900077" target="_blank" rel="noopener noreferrer">+244 927900077</a>
+                <a class="contacts-link" href="https://wa.me/244932373335" target="_blank" rel="noopener noreferrer">+244 932 373 335</a>
+                <p class="contacts-text" style="margin-top: 16px;">Gmail:</p>
+                <a class="contacts-link" href="mailto:ukaitata@gmail.com">ukaitata@gmail.com</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const contactsModal = document.getElementById('contactsModal');
+            const contactsBackdrop = document.getElementById('contactsBackdrop');
+            const contactsClose = document.getElementById('contactsClose');
+            let lastFocusedEl = null;
+            let trapTabHandler = null;
+
+            function getContactsFocusable() {
+                return Array.from(
+                    contactsModal.querySelectorAll(
+                        'a[href], button:not([disabled]), textarea, input, select, [tabindex]:not([tabindex="-1"])'
+                    )
+                ).filter(function (el) {
+                    return el.offsetParent !== null;
+                });
+            }
+
+            function trapTab(e) {
+                if (e.key !== 'Tab') return;
+                const focusable = getContactsFocusable();
+                if (focusable.length === 0) return;
+
+                const first = focusable[0];
+                const last = focusable[focusable.length - 1];
+
+                if (e.shiftKey) {
+                    if (document.activeElement === first) {
+                        e.preventDefault();
+                        last.focus();
+                    }
+                } else {
+                    if (document.activeElement === last) {
+                        e.preventDefault();
+                        first.focus();
+                    }
+                }
+            }
+
+            function openContacts() {
+                lastFocusedEl = document.activeElement;
+                contactsModal.classList.add('is-open');
+                contactsModal.setAttribute('aria-hidden', 'false');
+                contactsClose.focus();
+
+                trapTabHandler = trapTab;
+                contactsModal.addEventListener('keydown', trapTabHandler);
+            }
+
+            function closeContacts() {
+                contactsModal.classList.remove('is-open');
+                contactsModal.setAttribute('aria-hidden', 'true');
+
+                if (trapTabHandler) {
+                    contactsModal.removeEventListener('keydown', trapTabHandler);
+                    trapTabHandler = null;
+                }
+
+                if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
+                    lastFocusedEl.focus();
+                }
+            }
+
+            const chatToggle = document.getElementById('chatToggle');
+            const chatPanel = document.getElementById('chatPanel');
+            const chatClose = document.getElementById('chatClose');
+            const chatMessages = document.getElementById('chatMessages');
+            const chatForm = document.getElementById('chatForm');
+            const chatInput = document.getElementById('chatInput');
+
+            function openChat() {
+                chatPanel.classList.add('is-open');
+                chatPanel.setAttribute('aria-hidden', 'false');
+                chatToggle.setAttribute('aria-label', 'Fechar chat');
+                chatToggle.setAttribute('aria-expanded', 'true');
+                chatInput.focus();
+
+                // Remove o indicador de notificação ao abrir
+                const notification = chatToggle.querySelector('.chat-notification');
+                if (notification) notification.classList.add('is-hidden');
+
+                // Mensagem inicial (uma vez)
+                if (chatMessages.children.length === 0) {
+                    appendMessage('bot', 'Olá! Como posso ajudar?');
+                }
+            }
+
+            function closeChat() {
+                chatPanel.classList.remove('is-open');
+                chatPanel.setAttribute('aria-hidden', 'true');
+                chatToggle.setAttribute('aria-label', 'Abrir chat');
+                chatToggle.setAttribute('aria-expanded', 'false');
+            }
+
+            function appendMessage(sender, text) {
+                const wrap = document.createElement('div');
+                wrap.className = 'chat-bubble ' + (sender === 'user' ? 'is-user' : 'is-bot');
+                wrap.textContent = text;
+                chatMessages.appendChild(wrap);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+
+            chatToggle.addEventListener('click', function () {
+                if (chatPanel.classList.contains('is-open')) closeChat();
+                else openChat();
+            });
+
+            chatClose.addEventListener('click', closeChat);
+
+            chatForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+                const value = chatInput.value.trim();
+                if (!value) return;
+
+                appendMessage('user', value);
+                chatInput.value = '';
+
+                // Resposta mock (front-end)
+                window.setTimeout(function () {
+                    appendMessage('bot', 'Perfeito! Vou te ajudar com isso.');
+                }, 500);
+            });
+
+            // CTAs (botões) abrem o modal de contactos
+            const ctas = document.querySelectorAll('[data-contacts-open]');
+            ctas.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    openContacts();
+                });
+            });
+
+            contactsClose.addEventListener('click', closeContacts);
+            contactsBackdrop.addEventListener('click', closeContacts);
+            window.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && contactsModal.classList.contains('is-open')) {
+                    closeContacts();
+                }
+            });
+        })();
+    </script>
+
+</body>
+</html>
